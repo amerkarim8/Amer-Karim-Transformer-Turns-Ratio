@@ -80,7 +80,7 @@ function runIdeal(){
       row('القدرة (W)',f(r.power))+
       row('قدرة الثانوي (W)',f(r.secondaryVoltage*r.secondaryCurrent))+
       '</table>'+
-      '<p class="big">جهد الثانوي <span class="ltr">'+f(r.secondaryVoltage)+'</span> V وتياره <span class="ltr">'+f(r.secondaryCurrent)+'</span> A</p>';
+      '<p class="big">جهد الثانوي <span class="ltr">'+f(r.secondaryVoltage)+' V</span> وتياره <span class="ltr">'+f(r.secondaryCurrent)+' A</span></p>';
   }catch(e){fail('idealout',e);}
 }
 function runEff(){
